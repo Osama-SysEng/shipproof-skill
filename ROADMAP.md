@@ -1,6 +1,13 @@
-# 100x Pro — development plan
+# ShipProof — development plan
 
-Goal: a stronger, faster, more accurate, more advanced skill layer that keeps 100x’s finish-the-job discipline, without requiring the original CLI and with evidence that the improvements are real.
+Goal: a stronger, faster, more accurate, more advanced skill layer that keeps the finish-the-job discipline, without requiring the original CLI and with evidence that the improvements are real.
+
+## v1.1.0 — ShipProof rename and strength stack
+
+- Renamed from “100x Pro” to **ShipProof**, with a standalone `DESCRIPTION.md`.
+- Added run manifest, traceability matrix, regression corpus, adversarial pass, human gate, impact analysis, and cost/time/token ledger.
+- Added a v1.1 strength table, release checklist updates, and changelog.
+- Acceptance: the new features are specified and wired into `SKILL.md`/the portable prompt; they are not claimed as measured improvements until `P7`/evaluation runs finish.
 
 ## Principles
 
@@ -50,9 +57,9 @@ Goal: a stronger, faster, more accurate, more advanced skill layer that keeps 10
 - Pre-register tasks/criteria; report distributions and failures; do not tune only on the eval set.
 - Acceptance: a published eval report with sample sizes, controls, limitations, and a decision (ship/iterate/reject).
 
-### P6 — Release (output: v1.0.0)
+### P6 — Release (output: v1.0.1)
 
-- Version, checksums/provenance, README/NOTICE/i18n, install/uninstall, migration note.
+- Version, checksums/provenance, README/NOTICE/i18n, install/uninstall, migration note, changelog.
 - Acceptance: public repo/release, checksum verified, clean install/uninstall, one full app run with fresh review, one unattended/fill run with safe resume, and a bakeoff report.
 
 ## Milestones
@@ -65,7 +72,8 @@ Goal: a stronger, faster, more accurate, more advanced skill layer that keeps 10
 | M3 | Scope/quality v1 | Check matrix/templates; fixture coverage |
 | M4 | Speed/handoff v1 | Fast path, compaction, handoff/watchdog tests |
 | M5 | Evaluation v1 | Held-out tasks + bakeoff + metrics |
-| M6 | v1.0.0 | Public release; install/uninstall; full/unattended smoke |
+| M6 | v1.0.1 | Public release; install/uninstall; full/unattended smoke |
+| M7 | v1.1.0 | Public release; manifest/traceability/regression/adversarial/human-gate; eval plan |
 
 ## Metrics
 
@@ -85,6 +93,12 @@ Goal: a stronger, faster, more accurate, more advanced skill layer that keeps 10
 - **Cost/time:** budgets, model routing, independent helpers only, stop/report.
 - **Security/privacy:** guardrails, no production without request, read ledger before unknown checks, untrusted data is data.
 - **Maintenance:** version/changelog, regression fixtures, source attribution, compatibility notes.
+
+### P7 — v1.1.0 (output: SKILL.md/README/DESCRIPTION/CHANGELOG)
+
+- Add run manifest, traceability matrix, regression corpus, adversarial pass, human gate, impact analysis, and cost/time/token ledger.
+- Update mode names, README, standalone description, changelog, and portable prompt.
+- Acceptance: every v1.1 feature is specified in the skill and portable prompt; release checklist updated; no claim of measured improvement until evaluation runs; public release/checksum verified; clean install/uninstall.
 
 ## Release checklist
 

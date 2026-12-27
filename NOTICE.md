@@ -1,6 +1,6 @@
 # Notice
 
-This project, 100x Pro, is an independent synthesis of workflow ideas and documentation from:
+This project, **ShipProof** (formerly 100x Pro), is an independent synthesis of workflow ideas and documentation from:
 
 - **DeadInternetStudios/100x-engineer-skill** — https://github.com/DeadInternetStudios/100x-engineer-skill — MIT License.
 - The original 100x project and its documentation, including its skill files, verification guide, must-not-break guidance, judge/handoff concepts, and harness notes.
