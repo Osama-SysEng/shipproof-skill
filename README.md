@@ -40,9 +40,13 @@ NOTICE.md                # attribution / original source
 - It does not guarantee that a check is strong; mutation results and survivor reading are part of the claim.
 - It does not promise CLI compatibility with the original 100x unless implemented.
 
+## Proof status
+
+v1.0.1 is a design synthesis, not an independent evaluation. It has not yet been through a blind bakeoff, held-out task suite, routing tests, or mutation eval of its own checks. The “stronger/faster/more accurate” claims are design claims until those runs exist. See `ROADMAP.md` P5.
+
 ## Version
 
-1.0.0 — 2026-12-27. First independent Pro release: consolidated workflow, stronger proof ledger, risk tiers, judge/handoff protocol, quality expansion, and skill-evaluation plan.
+1.0.1 — design synthesis with an explicit proof-status caveat. v1.0.0 was the first independent Pro release; v1.0.1 adds the proof-status statement and keeps the same scope.
 
 ## License
 

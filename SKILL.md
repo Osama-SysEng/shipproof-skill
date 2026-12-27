@@ -4,7 +4,7 @@ description: "Use when the owner asks for a fix, feature, app, prototype, review
 license: MIT
 compatibility: "Model-agnostic. Needs a coding agent that can read SKILL.md and run tools/commands. Optional: a 100x-compatible CLI or browser/Playwright, a second model for review, and a shell for checks. No single vendor tool is required."
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   updated: "2026-12-27"
 ---
 
@@ -19,6 +19,8 @@ This is a model-agnostic skill for coding agents. It sizes the job, builds only 
 **Not a replacement for product judgment.** The skill can widen scope deliberately, but it does not invent features the owner did not ask for. In a normal build, the main path works end to end before extras. Extras go behind a seam with a cut hint, or into the next asks.
 
 **Attribution.** This is an independent, improved skill derived from ideas and documentation in `DeadInternetStudios/100x-engineer-skill` (MIT). It is not affiliated with or endorsed by that project. See `NOTICE.md`.
+
+**Proof status of this version.** v1.0.1 is a design synthesis, not an independent evaluation. It has not yet been through a blind bakeoff, a held-out task suite, routing tests, or a mutation eval of its own checks. Claims that it is “stronger/faster/more accurate” are design claims until those runs exist; see `ROADMAP.md` P5 for the evaluation plan.
 
 ---
 
